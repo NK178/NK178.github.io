@@ -14,7 +14,6 @@ isOutputShowed = False;
 isHandAnnotated = False; 
 shouldSaveCSV = True; 
 
-
 #initialize with new version of media pipeline, need ref to that hand_landmarker.task)  
 baseOptions = mp.tasks.BaseOptions(
     model_asset_path='hand_landmarker.task',

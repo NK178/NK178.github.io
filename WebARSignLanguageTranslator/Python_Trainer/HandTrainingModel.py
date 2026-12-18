@@ -64,7 +64,7 @@ model.fit(
 model.save("hand_model.h5")
 
 print("Training model done!")
-
+    
 
 # import pandas as pd
 # import numpy as np
